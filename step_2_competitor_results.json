@@ -1,0 +1,34 @@
+{
+  "competitors": [
+    {
+      "name": "Etisalat Egypt",
+      "pricing": "Custom pricing based on call volume and features; mid to high range due to brand value and infrastructure",
+      "strengths": "Established reputation, integrated telecom infrastructure, 24/7 multilingual support",
+      "weaknesses": "High cost, limited customization for niche industries, complex contract terms"
+    },
+    {
+      "name": "Vodafone Egypt",
+      "pricing": "Tiered pricing (basic: $200/month, premium: $500/month for advanced features)",
+      "strengths": "Scalable solutions, strong enterprise partnerships, AI-powered analytics integration",
+      "weaknesses": "Limited transparency in pricing, poor legacy system compatibility, slower onboarding"
+    },
+    {
+      "name": "Mobinil (Orascom Telecom)",
+      "pricing": "Subscription model ($300/month) with add-ons for analytics and CRM tools",
+      "strengths": "Focus on tech-driven automation, competitive pricing for mid-sized businesses",
+      "weaknesses": "Narrow industry specialization, limited compliance features for data privacy"
+    },
+    {
+      "name": "Orange Egypt",
+      "pricing": "Pay-per-call rate ($0.05/call) with bulk discounts",
+      "strengths": "Cost-effective for high-volume callers, flexible contract terms",
+      "weaknesses": "Limited customer support hours, basic CRM integration"
+    },
+    {
+      "name": "CallCenter Egypt (BPO)",
+      "pricing": "Outsourcing rates ( $150-$250/hour based on skill level)",
+      "strengths": "Localized expertise, customizable workflows for specific industries",
+      "weaknesses": "Scalability limitations, dependency on third-party tech tools"
+    }
+  ]
+}

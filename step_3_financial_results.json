@@ -1,0 +1,8 @@
+{
+  "startup_cost": 200000.0,
+  "monthly_cost": 20000.0,
+  "expected_revenue_year_1": 3000000.0,
+  "break_even_months": 8.0,
+  "required_funding": 360000.0,
+  "roi_estimate": 6.78
+}
